@@ -50,7 +50,7 @@ specifiers:
   rxjs: 7.5.7
   supertest: 6.3.0
   ts-jest: 29.0.3
-  ts-loader: 9.4.1
+  ts-loader: 10.0.0
   ts-node: 10.9.1
   tsconfig-paths: 4.1.0
   typescript: 4.8.4
@@ -107,7 +107,7 @@ devDependencies:
   prettier: 2.7.1
   supertest: 6.3.0
   ts-jest: 29.0.3_lgvxzj4uduf2ax2wmeelh2feoa
-  ts-loader: 9.4.1_qqxisngxjbp7lstdk7boexbu3e
+  ts-loader: 10.0.0_qqxisngxjbp7lstdk7boexbu3e
   ts-node: 10.9.1_t6iukbiom2jlsbp4uv3roalcz4
   tsconfig-paths: 4.1.0
   typescript: 4.8.4
@@ -5082,9 +5082,18 @@ packages:
     resolution: {integrity: sha512-1fygroTLlHu66zi26VoTDv8yRgm0Fccecssto+MhsZ0D/DGW2sm8E8AjW7NU5VVTRt5GxbeZ5qBuJr+HyLYkjQ==}
     dev: true
 
+  /picocolors/1.1.1:
+    resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
+    dev: true
+
   /picomatch/2.3.1:
     resolution: {integrity: sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==}
     engines: {node: '>=8.6'}
+    dev: true
+
+  /picomatch/4.0.7:
+    resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
+    engines: {node: '>=12'}
     dev: true
 
   /pino-abstract-transport/1.0.0:
@@ -5601,6 +5610,11 @@ packages:
     engines: {node: '>= 8'}
     dev: true
 
+  /source-map/0.8.0:
+    resolution: {integrity: sha512-d8EqvL+k/SOXCreS/SUzg2ciyHqBBLcN/yuRjFsbvVhHTE2pgei7oAhmPM7kWFbkX6OSMQfUq4KbkF3au9lhYQ==}
+    engines: {node: '>= 12'}
+    dev: true
+
   /sourcemap-codec/1.4.8:
     resolution: {integrity: sha512-9NykojV5Uih4lgo5So5dtw+f0JgJX30KCNI8gwhz2J9A15wD0Ml6tjHKwf6fTSa6fAdVBdZeNOs9eJ71qCk8vA==}
     dev: true
@@ -5935,17 +5949,20 @@ packages:
       yargs-parser: 21.1.1
     dev: true
 
-  /ts-loader/9.4.1_qqxisngxjbp7lstdk7boexbu3e:
-    resolution: {integrity: sha512-384TYAqGs70rn9F0VBnh6BPTfhga7yFNdC5gXbQpDrBj9/KsT4iRkGqKXhziofHOlE2j6YEaiTYVGKKvPhGWvw==}
-    engines: {node: '>=12.0.0'}
+  /ts-loader/10.0.0_qqxisngxjbp7lstdk7boexbu3e:
+    resolution: {integrity: sha512-yXNA40inaJeU0SIq6/DtbLjNCCAPuPUXXMib0+BoUTKA/i7Nmv+TqNC2ZeJBqxa5Caz/QVhulbt2aHN4BF9hJQ==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
-      typescript: '*'
-      webpack: ^5.0.0
+      loader-utils: '*'
+      typescript: '>=7.1.2 || >=7.2.0-0'
+      webpack: ^4.0.0 || ^5.0.0
+    peerDependenciesMeta:
+      loader-utils:
+        optional: true
     dependencies:
-      chalk: 4.1.2
-      enhanced-resolve: 5.10.0
-      micromatch: 4.0.5
-      semver: 7.3.8
+      picocolors: 1.1.1
+      picomatch: 4.0.7
+      source-map: 0.8.0
       typescript: 4.8.4
       webpack: 5.74.0
     dev: true
